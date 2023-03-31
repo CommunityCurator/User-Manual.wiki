@@ -10,5 +10,5 @@ The Covid-19 virus brought to light a great deal of issues facing modern societi
 
 
 ## Table of Contents
-[[Glossary]]
-[[References]]
+* [[Glossary]] 
+* [[References]]
