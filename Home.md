@@ -1,13 +1,21 @@
 **Author:** Tony Griffin
 
-Welcome to the Community Curator user manual! The goal at Community Curator is to cultivate real-world, community-driven activities & relationships and create a genuine connection to the communities we inhabit. Our team appreciates and thanks you for your business and support, and cannot wait to assist you!
+Welcome to the Community Curator user manual! The goal at Community Curator is to cultivate real-world, community-driven activities and relationships, as well as create a genuine connection to the communities we inhabit. Our team appreciates and thanks you for your business and support, and cannot wait to assist you!
 
 ## Problem
 
-The Covid-19 virus brought to light a great deal of issues facing modern societies. Loneliness, isolation, and alienation are just a handful of the problems we find ourselves and our communities confronted with. The modern age of social networking and internet relationships continues to fuel a disconnect between individuals and their communities. These issues do not occur in isolation; with a decrease in the number of fruitful friendships, a decrease in life satisfaction follows (Cox). Furthermore, an increase in people moving has increased alienation within communities (Carrigan). People and communities are being left behind; this is unacceptable! Despite our growing use of the internet, there does not exist a tool to act as an effective resource to find and maintain vital community connections. Community Curator seeks to remedy this.
+The COVID-19 virus brought to light a great deal of issues facing modern societies. Loneliness, isolation, and alienation are just a handful of the problems we find ourselves and our communities confronted with. The modern age of social networking and internet relationships continues to fuel a disconnect between individuals and their communities. These issues do not have isolated effects; with a decrease in the number of meaningful friendships, a decrease in life satisfaction follows (Cox). Furthermore, an increase in people relocating has increased alienation within communities (Carrigan). People and communities are being left behind; this is unacceptable! Despite our growing use of the internet, a tool does not yet exist to act as an effective resource in finding and maintaining vital community connections. Community Curator seeks to remedy this.
 
 ## Solution
 
+Community Curator is the solution to fix this growing divide between individuals and their communities. Our software solution removes many of the repetitive steps that are necessary to join a group and to maintain connection to that group. We do this by presenting you with a centralized hub for you to join and create groups, find relevant and nearby events, and get involved in the community!
+
+In this User Guide, we seek to be clear and concise to grant you the ability to get started with our product as soon as possible. If you are utilizing this software for yourself, this guide will show you how to ...
+[FILL IN AS NEW PAGES ARE CREATED]
+
+If you are utilizing this software on behalf of a group, this guide will demonstrate how to ... [FILL IN AS NEW PAGES ARE CREATED]
+
+We again welcome you to Community Curator! 
 
 ## Table of Contents
 * [[Glossary]] 
