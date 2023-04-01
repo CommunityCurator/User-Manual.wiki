@@ -19,4 +19,5 @@ We again welcome you to Community Curator!
 
 ## Table of Contents
 * [[Glossary]] 
+* [[Individual Users]]
 * [[References]]
