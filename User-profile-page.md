@@ -1,3 +1,5 @@
+Author: Mariia Ellis
+
 To redirect to your profile page click Profile button on the navigation bar in the top of your window
 ![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/profile-button.png)
 On your profile page you can find a search bar on the left side of your window to search for groups by city, name, category or a keyword. 
