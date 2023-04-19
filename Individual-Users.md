@@ -8,3 +8,4 @@ When you first reach your Welcome page, you should see a screen like this:
 ![](https://github.com/CommunityCurator/User-Manual/blob/main/main%20page.jpg)
 
 From here, you can easily navigate from group to event by clicking one each picture shown here:
+https://github.com/CommunityCurator/User-Manual/blob/main/comcur1.jpg
