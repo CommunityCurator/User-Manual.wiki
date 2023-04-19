@@ -5,6 +5,6 @@ Some of the groups and events you can join are already in the website but also y
 
 When you first reach your Welcome page, you should see a screen like this:
 
-
+![](https://github.com/CommunityCurator/User-Manual/blob/main/main%20page.jpg)
 
 From here, you can easily navigate from group to event by clicking one each picture shown here:
