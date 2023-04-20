@@ -18,6 +18,7 @@ If you are utilizing this software on behalf of a group, this guide will demonst
 We again welcome you to Community Curator! 
 
 ## Table of Contents
-* [[Glossary]] 
+* [[Glossary]]
+* [[Groups page]]
 * [[Individual Users]]
 * [[References]]
