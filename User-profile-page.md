@@ -1,4 +1,4 @@
-Author: Mariia Ellis
+Authors: Mariia Ellis, Samuel Lahjiri
 
 To redirect to your profile page click Profile button on the navigation bar in the top of your window
 ![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/profile-button.png)
@@ -10,3 +10,11 @@ To add new interests scroll to the bottom of the page and click on ADD NEW INTER
 You will see a pop up window interests. Pick as many as you wish by clicking on each card. After clicking the card will disappear. It means interest was added to your profile.
 ![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/choose-new-interests.png)
 After new interests were added recommended groups based on your interests will be updated.
+
+You can see an overview of all the Recommended Groups and event that based on the user interest one the right side of the page. 
+Some of the groups and events you can join are already in the website but also you can be able to create your own group. Using "create new group" button.
+
+![](https://github.com/CommunityCurator/User-Manual/blob/main/main%20page.jpg)
+
+From here, you can easily navigate from group to group or event to event by clicking one each picture shown here:
+![](https://github.com/CommunityCurator/User-Manual/blob/main/comcur1.jpg)
