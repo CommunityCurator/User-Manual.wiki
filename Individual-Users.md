@@ -19,3 +19,23 @@ Some of the groups and events you can join are already in the website but also y
 
 From here, you can easily navigate from group to group or event to event by clicking one each picture shown here:
 ![](https://github.com/CommunityCurator/User-Manual/blob/main/comcur1.jpg)
+
+## Log in / Log out
+Author: Mariia Ellis
+
+Step 1: Open your web browser and navigate to the https://www.communitycurator.net
+
+Step 2: Once you are on the webpage, look for the login button in the upper right-hand corner of the page.
+![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/login-button.png)
+
+Step 3: Click on the login button
+You will see a pop-up window. If you already have a registered account enter your email and password, and click the login button.
+![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/login-module.png)
+
+If you do not have an account, click on the signup button.
+![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/signup-button.png)
+
+Step 4: Once you logged in you will be redirected to your home page.
+If you wish to exit your account at any time, click on the logout button that is located in the upper right-hand corner of the page.
+![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/logout-button.png)
+
