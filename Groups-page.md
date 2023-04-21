@@ -10,3 +10,8 @@ Once on the group page, you will see a list of all the groups that is in our dat
 
 ![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/groups-page.png)
 
+A search bar can be found on the top of the page to search for groups.
+
+![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/groups-search-bar.png)
+
+
