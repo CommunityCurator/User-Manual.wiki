@@ -1,4 +1,4 @@
-Authors: Mariia Ellis, Samuel Lahjiri
+Authors: Mariia Ellis, Samuel Lahjiri, Joel Lavinder
 
 ## User Profile 
 To redirect to your profile page click Profile button on the navigation bar in the top of your window
@@ -32,6 +32,7 @@ Step 3: At the bottom of the login window you will see an option to "Signup."
 ![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/signup-button.png)
 
 Step 4: Click the link and proceed to fill in all of the required information.
+![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/signup-form.png)
 
 Step 5: When all information has been accurately entered, click the button at the bottom of the page.
 
