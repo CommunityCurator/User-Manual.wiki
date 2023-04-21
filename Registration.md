@@ -1,3 +1,0 @@
-Author: Joel Lavinder
-
-...In Progress...
