@@ -14,4 +14,8 @@ A search bar can be found on the top of the page to search for groups.
 
 ![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/groups-search-bar.png)
 
+You can search for groups by group name. Type a name on the search field and click on the magnifying glass icon to run the search. 
+
+![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/search-groups-by-name.png)
+
 
