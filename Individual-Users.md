@@ -1,4 +1,4 @@
-Authors: Mariia Ellis, Samuel Lahjiri, Joel Lavinder
+Authors: Mariia Ellis, Samuel Lahjiri
 
 ## User Profile 
 To redirect to your profile page click Profile button on the navigation bar in the top of your window
