@@ -35,6 +35,7 @@ Step 4: Click the link and proceed to fill in all of the required information.
 ![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/signup-form.png)
 
 Step 5: When all information has been accurately entered, click the button at the bottom of the page.
+![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/registration-form-signup-button.png)
 
 Step 6: Once complete, you will be redirected to your home page.
 ![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/user-homepage.png)
