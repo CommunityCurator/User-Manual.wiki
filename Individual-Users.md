@@ -25,7 +25,7 @@ Author: Joel Lavinder
 
 Step 1: Open your web browser and navigate to the https://www.communitycurator.net/
 
-Step 2: Once you are on the webpage, click on the login button You will see a pop-up window.
+Step 2: Once you are on the webpage, click on the login button you will see a pop-up window.
 ![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/login-button.png)
 
 Step 3: At the bottom of the login window you will see an option to "Signup."
