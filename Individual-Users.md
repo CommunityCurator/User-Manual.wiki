@@ -59,3 +59,23 @@ Step 4: Once you logged in you will be redirected to your home page.
 If you wish to exit your account at any time, click on the logout button that is located in the upper right-hand corner of the page.
 ![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/logout-button.png)
 
+## Recommended groups
+Authors: Mariia Ellis
+
+You can see groups recommended based on your interests and based on groups that you have already joined.
+Recommendations are displayed on your profile page on the right side of the screen.
+![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/recommended-groups.png)
+
+Group recommendations will be updated if you add or delete interests or if you join/leave groups.
+
+## Add/remove interest
+Author: Mariia Ellis
+
+To add new interest scroll to the bottom of your profile page and locate "Add new interest" button.
+![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/add-interest-button.png)
+
+When you click on that button, you can see the pop-up window with all interests. Choose as many interests as you wish by simply clicking "add" button. When you finish, clock the close button.
+![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/add-interest-modal.png)
+
+
+
