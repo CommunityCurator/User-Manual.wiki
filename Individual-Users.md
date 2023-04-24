@@ -60,7 +60,7 @@ If you wish to exit your account at any time, click on the logout button that is
 ![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/logout-button.png)
 
 ## Recommended groups
-Authors: Mariia Ellis
+Author: Mariia Ellis
 
 You can see groups recommended based on your interests and based on groups that you have already joined.
 Recommendations are displayed on your profile page on the right side of the screen.
