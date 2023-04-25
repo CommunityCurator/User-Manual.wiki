@@ -84,3 +84,17 @@ When you click on that button, you can see the pop-up window with all interests.
 Why to spend time trying to find where to go in your free time? Just use our recommended events feature. On your profile page check recommended events right below recommended groups. All these events are happening in your city. If you want to see more simply scroll left and right or use "events" button on the navigation bar in the upper right corner of the screen.
 ![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/recommended-events.png)
 
+## Create a new group
+**Author:** Mariia Ellis
+
+Cannot find a group you like? Just create one! On your profile page find "create new group" button that is located right below the search bar.
+![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/create-new-group-button.png)
+
+When you click the button, you see a small pop-up window with fields to fill up to let others know what the group is about. Please note that all fields are required to be filled up.
+![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/group-creation-form.png)
+
+The field category has a drop down menu with categories that already exist. You can pick related category or just type a new one.
+![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/group-category-dropdown.png)
+
+After you finish, simply click the "create" button.
+![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/create-new-group.png)
