@@ -1,5 +1,5 @@
 ## User Profile 
-Authors: Mariia Ellis, Samuel Lahjiri
+**Authors:** Mariia Ellis, Samuel Lahjiri
 
 To redirect to your profile page click Profile button on the navigation bar in the top of your window
 ![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/profile-button.png)
@@ -21,7 +21,7 @@ From here, you can easily navigate from group to group or event to event by clic
 ![](https://github.com/CommunityCurator/User-Manual/blob/main/comcur1.jpg)
 
 ## Registration
-Author: Joel Lavinder
+**Author:** Joel Lavinder
 
 Step 1: Open your web browser and navigate to the https://www.communitycurator.net/
 
@@ -41,7 +41,7 @@ Step 6: Once complete, you will be redirected to your home page.
 ![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/user-homepage.png)
 
 ## Log in / Log out
-Author: Mariia Ellis
+**Author:** Mariia Ellis
 
 Step 1: Open your web browser and navigate to the https://www.communitycurator.net
 
@@ -60,7 +60,7 @@ If you wish to exit your account at any time, click on the logout button that is
 ![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/logout-button.png)
 
 ## Recommended groups
-Author: Mariia Ellis
+**Author:** Mariia Ellis
 
 You can see groups recommended based on your interests and based on groups that you have already joined.
 Recommendations are displayed on your profile page on the right side of the screen.
@@ -69,7 +69,7 @@ Recommendations are displayed on your profile page on the right side of the scre
 Group recommendations will be updated if you add or delete interests or if you join/leave groups.
 
 ## Add/remove interest
-Author: Mariia Ellis
+**Author:** Mariia Ellis
 
 To add new interest scroll to the bottom of your profile page and locate "Add new interest" button.
 ![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/add-interest-button.png)
@@ -78,4 +78,9 @@ When you click on that button, you can see the pop-up window with all interests.
 ![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/add-interest-modal.png)
 
 
+## Recommended events
+**Author:** Mariia Ellis
+
+Why to spend time trying to find where to go in your free time? Just use our recommended events feature. On your profile page check recommended events right below recommended groups. All these events are happening in your city. If you want to see more simply scroll left and right or use "events" button on the navigation bar in the upper right corner of the screen.
+![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/recommended-events.png)
 
