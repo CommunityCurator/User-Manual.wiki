@@ -1,8 +1,6 @@
 ## Navigation to groups
 **Author:** Joseph Arias
 
-** In Progess **
-
 To redirect to the Groups page, click on the Groups tab on the navigation bar in the top of your window.
 
 ![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/groups-nav-tab.png)
@@ -18,11 +16,14 @@ A search bar can be found on the top of the page to search for groups.
 You can search for groups by group name. Type a name on the search field and click on the magnifying glass icon to run the search. 
 
 ![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/search-groups-by-name.png)
+
 ![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/result-by-group-name.png)
 
 You can also search for groups by city.
 
 ![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/search-groups-by-city.png)
+
+![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/result-by-group-city.png)
 
 ## Join/Leave a group
 **Author:** Mariia Ellis
