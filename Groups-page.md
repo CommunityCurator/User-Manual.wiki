@@ -20,6 +20,10 @@ You can search for groups by group name. Type a name on the search field and cli
 ![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/search-groups-by-name.png)
 ![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/result-by-group-name.png)
 
+You can also search for groups by city.
+
+![](https://github.com/CommunityCurator/User-Manual/blob/main/screenshots/search-groups-by-city.png)
+
 ## Join/Leave a group
 **Author:** Mariia Ellis
 
